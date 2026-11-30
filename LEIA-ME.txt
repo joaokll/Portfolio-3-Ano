@@ -1,0 +1,1 @@
+Abra index.html após extrair todos os arquivos. CSS em style.css; JavaScript em script.js. Os 24 prints e Joker são locais. As artes oficiais dos outros personagens são carregadas pela internet via PlayStation; se indisponíveis, o fundo colorido permanece.
