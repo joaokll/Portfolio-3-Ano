@@ -41,4 +41,32 @@
     document.addEventListener('keydown', (event) => {
       if(event.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
     });
+
+const characterVoices = {
+    "#humanas": "assets/voices/ryuji.mp3",
+    "#linguagens": "assets/voices/yusuke.mp3",
+    "#matematica": "assets/voices/makoto.mp3",
+    "#natureza": "assets/voices/morgana.mp3",
+    "#senai": "assets/voices/futaba.mp3"
+};
+
+const characterAudio = new Audio();
+
+characterAudio.volume = 0.8;
+
+document.querySelectorAll(".subject-chip").forEach(card => {
+    card.addEventListener("click", () => {
+        const voice = characterVoices[card.getAttribute("href")];
+
+        if (!voice) return;
+
+        characterAudio.pause();
+        characterAudio.src = voice;
+        characterAudio.currentTime = 0;
+
+        characterAudio.play().catch(error => {
+            console.warn("Erro ao reproduzir a voz:", error);
+        });
+    });
+});
   
