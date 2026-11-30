@@ -16,6 +16,7 @@
         <a href="#sobre">Sobre mim</a>
         <a href="#portfolio">Portfólio</a>
         <a href="#arquivo">Arquivo</a>
+        <a href="#jukebox">♫ Jukebox</a>
       </nav>
     </div>
   </header>
@@ -190,6 +191,22 @@
         <div class="cta-panel"><p>Fim da jornada do 3º ano. Obrigado por visitar meu portfólio!</p></div>
       </div>
     </section>
+    <section class="section" id="jukebox"><div class="wrap">
+      <p class="section-kicker">04 / BGM SELECT</p><h2 class="section-title">Jukebox</h2>
+      <div class="jukebox">
+        <div class="jb-header"><span>BGM SELECT</span><span>05</span></div>
+        <div class="jb-body">
+          <div class="jb-tabs" id="jbTabs"></div>
+          <div class="jb-now"><div class="jb-logo" aria-label="5 Royal">5<small>R</small></div><div class="jb-info"><span>NOW PLAYING</span><h3 id="jbTitle">Sem música</h3><p id="jbArtist">PHANTOM SOUND SYSTEM</p></div></div>
+          <div id="jbList" class="jb-list" aria-label="Playlist"></div>
+          <div class="jb-time"><span id="jbElapsed">0:00</span><span id="jbDuration">0:00</span></div>
+          <input id="jbSeek" type="range" min="0" max="1000" value="0" aria-label="Posição da música">
+          <div class="jb-controls"><button id="jbPrev" aria-label="Anterior">«</button><button id="jbPlay" aria-label="Reproduzir">▶</button><button id="jbNext" aria-label="Próxima">»</button><label class="jb-volume">VOL <input id="jbVol" type="range" min="0" max="1" step="0.01" value="0.65" aria-label="Volume"></label></div>
+          <div class="jb-bottom"><label class="jb-import">+ ADICIONAR MÚSICAS<input id="jbFiles" type="file" accept="audio/*,.mp3,.ogg,.wav,.m4a,.flac" multiple></label><span id="jbStatus" role="status"></span></div>
+          <audio id="jbAudio" preload="metadata"></audio>
+        </div>
+      </div>
+    </div></section>
   </main>
 
   <footer class="site-footer">
@@ -212,6 +229,8 @@
     </div>
   </div>
 
+  <script src="playlist.js" defer></script>
   <script src="script.js" defer></script>
+  <script src="jukebox.js" defer></script>
 </body>
 </html>

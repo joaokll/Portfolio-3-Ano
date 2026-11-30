@@ -1,1 +1,3 @@
 Abra index.html após extrair todos os arquivos. CSS em style.css; JavaScript em script.js. Os 24 prints e Joker são locais. As artes oficiais dos outros personagens são carregadas pela internet via PlayStation; se indisponíveis, o fundo colorido permanece.
+
+JUKEBOX: abra playlist.js para cadastrar músicas da pasta music/. O título é opcional; sem título personalizado, o nome do arquivo será exibido automaticamente. A playlist é gerada pelo JavaScript. O navegador não pode listar automaticamente uma pasta de um site estático. O botão Adicionar músicas permite selecionar arquivos locais sem editar o código. Não há arquivos de áudio incluídos. O áudio começa apenas mediante interação do visitante.
